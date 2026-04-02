@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6654","inscription","firefox","2026-04-02","passed","2026-04-02","","example.spec.ts","",""
+"","5250","inscription","webkit","2026-04-02","passed","2026-04-02","","example.spec.ts","",""
+"","3418","inscription","chromium","2026-04-02","passed","2026-04-02","","example.spec.ts","",""
